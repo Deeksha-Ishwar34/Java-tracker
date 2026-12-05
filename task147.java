@@ -10,7 +10,7 @@ public class task147 {
             arr[i]=sc.nextInt();
         }
         posnegzeronum(arr);
-
+     sc.close();
     }
     public static void posnegzeronum(int[] arr){
         int pos=0;
