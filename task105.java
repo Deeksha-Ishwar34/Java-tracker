@@ -25,7 +25,7 @@ public class task105 {
        System.out.println(maxsum);
     }
     public static boolean isVowel(char ch){
-        if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'){
+        if(ch=='a'||ch=='e'||ch=='i'||   ch=='o'||ch=='u'){
             return true;
         }
         return false;
