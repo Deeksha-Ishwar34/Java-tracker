@@ -1,6 +1,6 @@
 public class task107 {
     public static void main(String[] args) {
-        int[] arr={2,-1,2, 1};
+        int[] arr={2,-1,2,1};
         int k=3;
         longsub(arr,k);
     }
